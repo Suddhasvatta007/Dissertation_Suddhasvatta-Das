@@ -53,13 +53,13 @@ Dissertation_Suddhasvatta-Das/
 
 ### Dataset Size Convention
 
-Result subfolders named `{N}-{M}` correspond to datasets with **N test cases** and **M requirements**:
+Result subfolders named `{N}-{M}` correspond to datasets with **N test cases** and **M requirements**. The dataset names **D1**, **D2**, and **D3** are used interchangeably with their folder names throughout this repository:
 
-| Folder  | Dataset file                    |
-|---------|---------------------------------|
-| `36-20`   | `Datasets/mapped-dataset-36-20.xlsx`   |
-| `124-40`  | `Datasets/mapped-dataset-124-40.xlsx`  |
-| `248-80`  | `Datasets/mapped-dataset-248-80.xlsx`  |
+| Alias | Folder  | Dataset file                    |
+|-------|---------|---------------------------------|
+| **D2** | `36-20`   | `Datasets/mapped-dataset-36-20.xlsx`   |
+| **D3** | `124-40`  | `Datasets/mapped-dataset-124-40.xlsx`  |
+| **D1** | `248-80`  | `Datasets/mapped-dataset-248-80.xlsx`  |
 
 ---
 
@@ -233,6 +233,8 @@ Sections/Avoiding Starvation in Agile Regression Testing/
 **Hist-RTSGA variant:** Open and run `Pipelines/Hist-RTSGA/Hist_RTSGA.ipynb`. Run `New_Reqs_Per_Cycle.ipynb` to compute new-requirement-per-cycle statistics.
 
 Results (selection history `.xlsx` and coverage `.pdf` files) are written to `Results/`.
+
+> **Note:** The `.pdf` output files in `Results/` contain the combined results for **RTSGA**, **History-aware RTSGA**, and **Random Selection** — all three are consolidated into a single PDF per dataset size.
 
 ---
 
