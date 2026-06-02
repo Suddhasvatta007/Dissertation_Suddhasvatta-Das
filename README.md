@@ -71,9 +71,9 @@ No execution required. The `.xlsx` files in `Datasets/` are used directly as inp
 
 ---
 
-### 2. Common Metrics
+### 2. Baseline and Random
 
-#### Baseline — Value Driven Selector
+#### Baseline — BCPSO
 
 ```
 Common Metrics/Baseline/Value Driven Selector/
