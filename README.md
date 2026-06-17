@@ -1,4 +1,4 @@
-# Dissertation_Suddhasvatta-Das
+# Dissertation_Suddhasvatta
 
 Combined repository for all works in the dissertation.
 
