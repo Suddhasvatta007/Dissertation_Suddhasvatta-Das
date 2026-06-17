@@ -129,7 +129,7 @@ Open and run `Results/Random Selecton Code.ipynb`. Same file-selection flow as a
 
 ### 3. Sections
 
-#### 3.1 CUMULATIVE REGRESSION TESTING IN AGILE
+#### 8.2 CUMULATIVE REGRESSION TESTING IN AGILE
 
 ```
 Sections/CUMULATIVE REGRESSION TESTING IN AGILE/
@@ -163,7 +163,7 @@ Sections/CUMULATIVE REGRESSION TESTING IN AGILE/
 
 ---
 
-#### 3.2 Value Driven Selector
+#### 6.1 Value Driven Selector
 
 ```
 Sections/Value Driven Selector/
@@ -185,7 +185,7 @@ Sections/Value Driven Selector/
 
 ---
 
-#### 3.3 Value and Requirement Coverage Driven Selector
+#### 7.1 Value and Requirement Coverage Driven Selector
 
 ```
 Sections/Value and Requirement Coverage Driven Selector/
@@ -210,7 +210,7 @@ Sections/Value and Requirement Coverage Driven Selector/
 
 ---
 
-#### 3.4 Avoiding Starvation in Agile Regression Testing
+#### 8.1 Avoiding Starvation in Agile Regression Testing
 
 ```
 Sections/Avoiding Starvation in Agile Regression Testing/
@@ -238,7 +238,7 @@ Results (selection history `.xlsx` and coverage `.pdf` files) are written to `Re
 
 ---
 
-#### 3.5 Efficient Value and Requirement Coverage Driven Selector
+#### 7.2 Efficient Value and Requirement Coverage Driven Selector
 
 ```
 Sections/Efficient Value and Requirement Coverage Driven Selector/
